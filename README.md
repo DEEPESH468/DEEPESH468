@@ -1,5 +1,5 @@
 # 💫 About Me:
-about me to be pending
+Third-year B.Tech CSE (AI & ML) student passionate about Artificial Intelligence, Machine Learning, Computer Vision, and Generative AI. I enjoy building intelligent solutions, participating in hackathons, and exploring research-driven applications of AI. Always eager to learn, collaborate, and contribute to impactful projects in technology and innovation.
 
 
 ## 🌐 Socials:
